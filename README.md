@@ -28,16 +28,4 @@ It also demonstrates API testing using **Postman**.
 
 ---
 
-## 📸 Screenshots
-
-### 🔹 React Weather App UI (Search Example: Paris)
-![Weather App Screenshot](./images/weather-app.png)
-
-**Description:**  
-The UI displays weather information retrieved from OpenWeatherMap including the temperature, humidity, sunrise/sunset, and cloud condition.
-
----
-
-### 🔹 API Test in Postman (GET Request: Toronto)
-![Postman Screenshot](./images/postman-result.png)
 
